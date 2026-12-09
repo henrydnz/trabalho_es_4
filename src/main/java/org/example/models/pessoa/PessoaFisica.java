@@ -1,8 +1,9 @@
 package org.example.models.pessoa;
 
+import java.io.Serializable;
 import java.util.List;
 
-public class PessoaFisica extends Pessoa {
+public class PessoaFisica extends Pessoa implements Serializable {
     private String cpf;
 
     public PessoaFisica() {}
@@ -12,19 +13,8 @@ public class PessoaFisica extends Pessoa {
         this.cpf = cpf;
     }
 
-    public String getCpf() {
-        return cpf;
-    }
-
-    public void setCpf(String cpf) {
-        this.cpf = cpf;
-    }
-
     @Override
-    public String getDocumento() {
-        return this.cpf;
-    }
-
+    public String getDocumento() {return this.cpf;}
     @Override
     public void setDocumento(String documento) {
         this.cpf = documento;

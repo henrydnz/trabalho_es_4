@@ -9,11 +9,11 @@
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
         <version>3.3.4</version>
-        <relativePath/> <!-- lookup parent from repository -->
+        <relativePath/>
     </parent>
 
     <groupId>org.example</groupId>
-    <artifactId>trabalho_es_4</artifactId>
+    <artifactId>trabalho-t4</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <!-- 2. Propriedades cravadas no Java 21 -->
@@ -43,6 +43,13 @@
             <artifactId>postgresql</artifactId>
             <scope>runtime</scope>
         </dependency>
+
+        <dependency>
+            <groupId>org.models</groupId>
+            <artifactId>endereco-models</artifactId>
+            <version>1.0-SNAPSHOT</version>
+        </dependency>
+
     </dependencies>
 
     <!-- 3. Plugin obrigatório para rodar o Spring Boot corretamente -->

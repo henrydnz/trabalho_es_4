@@ -1,14 +1,22 @@
 package org.example.models.aluguel;
 
-public class Equipamento {
+import java.io.Serializable;
+
+public class Equipamento implements Serializable {
     private int numPatrimonio;
     private boolean isAlugado;
     private TipoEquipamento tipoEquipamento;
+    private Modelo modelo;
+    private Integer idEquipamento;
 
-    public Equipamento(int numPatrimonio, boolean isAlugado, TipoEquipamento tipoEquipamento) {
+    public Equipamento() {}
+
+    public Equipamento(int numPatrimonio, boolean isAlugado, TipoEquipamento tipoEquipamento, Modelo modelo, Integer idEquipamento) {
         this.numPatrimonio = numPatrimonio;
         this.isAlugado = isAlugado;
         this.tipoEquipamento = tipoEquipamento;
+        this.modelo = modelo;
+        this.idEquipamento = idEquipamento;
     }
 
     public int getNumPatrimonio() {
@@ -33,5 +41,21 @@ public class Equipamento {
 
     public void setTipoEquipamento(TipoEquipamento tipoEquipamento) {
         this.tipoEquipamento = tipoEquipamento;
+    }
+
+    public Modelo getModelo() {
+        return modelo;
+    }
+
+    public void setModelo(Modelo modelo) {
+        this.modelo = modelo;
+    }
+
+    public Integer getIdEquipamento() {
+        return idEquipamento;
+    }
+
+    public void setIdEquipamento(Integer idEquipamento) {
+        this.idEquipamento = idEquipamento;
     }
 }

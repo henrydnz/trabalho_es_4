@@ -1,17 +1,17 @@
 package org.example.models.pessoa;
 
-public class DDI {
-    private int nroDDI;
+import java.io.Serializable;
 
-    public DDI(int nroDDI) {
+public class DDI implements Serializable {
+    private String nroDDI;
+
+    public DDI() {}
+
+    public DDI(String nroDDI) {
         this.nroDDI = nroDDI;
     }
-
-    public int getNroDDI() {
+    public String getNroDDI() {
         return nroDDI;
     }
-
-    public void setNroDDD(int nroDDI) {
-        this.nroDDI = nroDDI;
-    }
+    public void setNroDDI(String nroDDI) { this.nroDDI =  nroDDI; }
 }
